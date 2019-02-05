@@ -1,5 +1,3 @@
-# Tableau
-
 ## Initialisation
 
 Déclaration et instanciation 
