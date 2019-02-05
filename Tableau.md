@@ -22,10 +22,26 @@ On peut aussi utiliser la notation int tab[] pour la déclaration dans le cas d'
 int n, tab[];
 ```
 
+## Longueur d'un tableau
+
+La longueur d'un tableau est un entier
+```java
+n = tab.length;
+```
+
+Un tableau est indexé à partir de 0.
+Le dernier élément a la position **tab.length - 1**
+Par exemple, si votre tableau à 5 éléments, le dernier indice est 4.
+
+Si vous sortez du tableau vous aurez une erreur de type 
+_Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException_
+
+
+
 ## Récupérer un élément d'un tableau
 
 ```java
-int n = tab1[2];
+n = tab1[2];
 ```
 
 pour l'afficher : 
@@ -49,7 +65,7 @@ tab[i] = n;
 Pour remplir aléatoirement un tableau, en utilisant une boucle.
 
 ```java
-for(int i = 0; i<tab.length; i++) {
+for(int i = 0; i < tab.length; i++) {
     tab[i] = (int)(Math.random()*1000);
 }
 ```
