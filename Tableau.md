@@ -21,3 +21,38 @@ On peut aussi utiliser la notation int tab[] pour la déclaration dans le cas d'
 ```java
 int n, tab[];
 ```
+
+## Récupérer un élément d'un tableau
+
+```java
+int n = tab1[2];
+```
+
+pour l'afficher : 
+
+```java
+System.out.println(tab[i]); 
+```
+
+## Remplir un tableau
+
+pour remplir un élément d'un tableau il faut préciser son index ( sa position )
+
+```java
+tab[0] = 1;
+tab[1] = 2;
+tab[2] = 3;
+...
+tab[i] = n;
+```
+
+Pour remplir aléatoirement un tableau, en utilisant une boucle.
+
+```java
+for(int i = 0; i<tab.length; i++) {
+    tab[i] = (int)(Math.random()*1000);
+}
+```
+
+
+ 
