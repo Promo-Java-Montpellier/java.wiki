@@ -12,6 +12,16 @@ La  documentation  concernant  chaque  paquetage
 
 On accède ainsi aux paquetages et à leur contenu.
 
+
+## Nomenclature :
+
+Un package doit respecter une norme d'écriture :
+* les caractères sont alphanumériques (a-z;0-9;.).
+* les caractères sont toujours écrits en minuscule.
+* les mots sont séparés par un point. Ceci défini un sous package (un dossier).
+* un package contient un nom de domaine écrit en inversé (ex:co.simplon)
+Exemple: `co.simplon.monpremierpackage`
+
 ## Les packages les plus importants
 
 ### java.lang
