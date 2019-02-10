@@ -12,7 +12,11 @@ class B implements C {
 
 On dit alors qu’elle implémente l’interface. 
 Dans  la  classe  B,  on  doit  alors obligatoirement donner  le  code de toutes les méthodes de l’interface.
-A noter : une classe B peut hériter d’une classe A et implémenter une ou plusieurs interfaces :
-class B extends A implements C, D {...};
+A noter : une classe B peut hériter d’une classe A et implémenter une ou plusieurs interfaces : 
+```
+class B extends A implements C, D {
+    ...
+};
+```
 
 Les méthodes des interfaces C et D doivent alors obligatoirement être définies dans la classe B.
