@@ -1,11 +1,5 @@
-## La classe
-Une classe est définie dans un fichier qui porte le même nom. Le nom commence toujours par une majuscule. 
-Il n'y a qu'une seule classe par fichier (sauf exception).  
-Exemple:  
-Classe : Animal  
-Fichier : Animal.java  
-
 ## Programmation orienté objet avec java
+
 ### L'approche objet
 En Java tout est objet (ou presque).  
 Les objets appartiennent forcément à une classe, qui divisent cet univers.
