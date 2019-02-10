@@ -31,3 +31,10 @@ Un projet est défini par un certain nombre de critères :
 * un builder
 * une JVM
 Un projet permet entre autre de créer une unité entre tous ces fichiers.
+
+## La classe
+Une classe est définie dans un fichier qui porte le même nom. Le nom commence toujours par une majuscule. 
+Il n'y a qu'une seule classe par fichier (sauf exception).  
+Exemple:  
+Classe : Animal  
+Fichier : Animal.java  
