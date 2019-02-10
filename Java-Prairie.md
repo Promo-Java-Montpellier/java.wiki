@@ -132,18 +132,6 @@ public Oiseau(int nombreDePatte, boolean teteSepare, int nombreDAile, String cou
 Oiseau oiseau = new Oiseau(2, true, 2, "noir");
 ```
 
-#### Destructeur
-En Java, on ne supprime pas d'objet.  
-C'est le ramasse-miette (garbage collector) qui s'exécute en tache de fond et détruit tous les objets qui ne sont plus référencés.  
-Un objet n'est plus référencé quand on lui assigne la valeur `null`, ou quand son scope (périmètre de vie) est fini (notion vue plus tard).  
-Il est très rare de forcer la destruction d'un objet par son assignation à null.  
-Nous n'avons donc aucune idée du moment où sera détruit l'objet.  
-Lorsque que l'objet est détruit, juste avant sa destruction le moteur Java appelle la méthode `finalize`.  
-Il est très rare et **déconseillé** d'implémenter du code dans le destructeur.
-Cependant, certaines situations nécessitent un nettoyage spécial que le ramasse-miettes ne peut pas effectuer lorsque la classe disparaît.  
-Par exemple, certains fichiers ont été ouverts pendant la durée de vie de l'objet et vous voulez vérifier qu'ils sont correctement fermés quand l'objet est détruit.  
-
-
 ## Static
 Le mot clef `static` est **très** important.  
 Jusqu'à présent nous avons vu les méthodes et propriétés liées à un objet (instance).  
