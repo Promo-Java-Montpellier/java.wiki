@@ -19,14 +19,6 @@ Un projet est défini par un certain nombre de critères :
 * une JVM
 Un projet permet entre autre de créer une unité entre tous ces fichiers.
 
-## Le package
-Les sources sont ordonnées en package. Un package est un dossier qui contient un ensemble de classes.  
-Un package doit respecter une norme d'écriture :
-* les caractères sont alphanumériques (a-z;0-9;.).
-* les caractères sont toujours écrits en minuscule.
-* les mots sont séparés par un point. Ceci défini un sous package (un dossier).
-* un package contient un nom de domaine écrit en inversé (ex:co.simplon)
-Exemple: `co.simplon.monpremierpackage`
 
 ## La classe
 Une classe est définie dans un fichier qui porte le même nom. Le nom commence toujours par une majuscule. 
