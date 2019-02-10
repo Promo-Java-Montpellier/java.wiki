@@ -1,5 +1,3 @@
-## Programmation orienté objet avec java
-
 ### L'approche objet
 En Java tout est objet (ou presque).  
 Les objets appartiennent forcément à une classe, qui divisent cet univers.
